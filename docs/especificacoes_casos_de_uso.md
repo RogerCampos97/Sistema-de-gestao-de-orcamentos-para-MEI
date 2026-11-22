@@ -1,6 +1,20 @@
 # Especificação de Caso de Uso
 
+| | |
+| --- | --- |
+| Projeto / Sistema: | Sistema de gerenciamento de orçamentos para MEIs |
+| Cliente / Solicitante: | APS - Análise e projeto de sistema |
+| Responsável(is): | Róger Campos |
+| Data: | 17/11/26 |
+| Versão: | 1.0 |
+
+<br>
+<br>
+
 Este documento contém as especificaçoes dos casos de uso do diagrama de casos de uso. Cada caso de uso está documentado separadamente e contém informações adicionais a respeito do mesmo.
+
+<br>
+<br>
 
 | Especificacao de Caso de Uso | UC — 01 Cadastrar Empresa — Sistema MEI |
 | --- | --- |
