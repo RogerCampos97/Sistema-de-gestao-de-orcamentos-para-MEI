@@ -55,13 +55,16 @@ flowchart TD
 ## telas
 
 ![tela inicial](/docs/prototipos/tela%20inicio.jpg)
+</br>
 tela inicial do app, onde leva a todas as funçoes principais.
 
 ![tela Clientes](/docs/prototipos/tela%20clientes.jpg)
+</br>
 tela de listagem e cadastro dos clientes.
 
 ![tela Serviços](/docs/prototipos/tela%20clientes.jpg)
+</br>
 tela de listagem e cadastro dos serviços.
 A tela de materiais é semelhante a essa.
-
+</br>
 As outras telas seguirão o mesmo padrão.
