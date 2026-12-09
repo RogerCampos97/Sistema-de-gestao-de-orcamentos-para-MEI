@@ -12,7 +12,7 @@
 
 ## Diagrama (PlantUML)
 
-![diagrama](docs/componentes.png)
+![diagrama](/docs/componentes.jpg)
 
 <br>
 
