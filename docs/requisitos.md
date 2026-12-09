@@ -72,4 +72,4 @@ Este documento tem como objetivo organizar as regras de negócio e requisitos su
 | RS1 | Segurança | O sistema deve armazenar os dados com  segurança, seguindo a LGPD | Alta | RF01, RF03 |
 | RS2 | Manutenção | O codigo deve ser organizado e bem documentado | Alta | - |
 | RS3 | Usabilidade | O sistema deve possuir menus intuitivos e textos de ajuda para que o usuário não tenha dificuldades no manuseio | Alta | - |
-| RS4 | O sistema deve ter uma interface disponível em mais de um idioma | Média | - | - |
+| RS4 | Usabilidade | O sistema deve ter uma interface disponível em mais de um idioma | Média | - |
